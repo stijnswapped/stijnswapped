@@ -43,16 +43,16 @@ const stijn = {
 
 ---
 
-## 📊 GitHub dashboard
+## 📊 GitHub activity
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=stijnswapped&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Stijn's GitHub stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stijnswapped&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+![GitHub followers](https://img.shields.io/github/followers/stijnswapped?style=for-the-badge&logo=github)
+![GitHub stars](https://img.shields.io/github/stars/stijnswapped?affiliations=OWNER&style=for-the-badge&logo=github)
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=stijnswapped&hide_border=true&theme=transparent" alt="GitHub streak" />
+<img src="https://raw.githubusercontent.com/stijnswapped/stijnswapped/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 
 </div>
 
