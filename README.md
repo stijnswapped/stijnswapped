@@ -1,131 +1,47 @@
-<div align="center">
+# Stijn van den Dool
 
-# Hey, I'm Stijn 👋
+**Security researcher and anti-cheat engineer.** Kernel-level game security, a Lua
+anti-cheat running in production, MoonSec deobfuscation and web security.
 
-### Full-stack developer · UI/UX builder · security-minded engineer
-
-I build fast, polished web products, developer tools, automation, and things that make the internet a little less boring.
-
-[![Website](https://img.shields.io/badge/Website-stijnx.nl-111111?style=for-the-badge\&logo=safari\&logoColor=white)](https://stijnx.nl/)
-[![GitHub](https://img.shields.io/badge/GitHub-stijnswapped-111111?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/stijnswapped)
-
-</div>
+[stijn.tf](https://stijn.tf) · [What I work on](https://stijn.tf/about) · [hello@stijn.tf](mailto:hello@stijn.tf)
 
 ---
 
-## ⚡ What I do
+Nineteen, with five of those years spent inside other people's software. The
+offensive history is documented publicly because it is where the instinct came
+from, not because it is the part I sell.
 
-```ts
-const stijn = {
-  builds: ["web apps", "developer tools", "automation", "AI-powered products"],
-  caresAbout: ["great UX", "speed", "security", "clean architecture"],
-  currentlyExploring: ["local AI", "real-time systems", "browser automation"],
-  philosophy: "Ship things people actually want to use."
-};
-```
+The work now is defensive: anti-cheat and detection engineering, kernel-level
+development, machine learning applied to behavioural detection, and the front of
+the stack that has to carry all of it.
 
-* 🧠 Full-stack product development
-* 🎨 UI/UX with a strong eye for detail
-* 🛡️ Security-conscious engineering
-* 🤖 AI tooling, automation & intelligent workflows
-* ⚙️ APIs, scraping, browser automation & backend systems
-* 🚀 Turning rough ideas into usable products
+## Current work
 
----
+**[Shroud](https://github.com/stijnswapped/Shroud)** · Python, JavaScript, Lua
+A correctness-first source-to-source obfuscator. It parses each language with a
+real frontend, applies scope-aware transformations, emits native source that
+still runs on the normal runtime, then runs the original and the transformed
+program and compares their output. Renames only what it can prove is safe:
+locals, never globals, object properties or exported names.
 
-## 🧰 Tech stack
+**[Myrqen](https://github.com/stijnswapped/Myrqen)** · TypeScript
+Security testing that runs inside the coding agent you already use.
+Source-available.
 
-<div align="center">
+Earlier security tooling lives on [@zyphcore](https://github.com/zyphcore):
+a web-security scanner, a website checker, a WPA deauthentication tool, and a
+malware behaviour simulation built for an isolated lab.
 
-[![My Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,vite,tailwind,html,css,python,docker,git,github,figma,vscode\&perline=8)](https://skillicons.dev)
+## Writing
 
-</div>
+**[How Lua VM obfuscators work, and how MoonSec comes apart](https://stijn.tf/writing/moonsec-deobfuscation)**
+Why virtualisation beats renaming, the structural reason an interpreter cannot
+protect itself, and the four-stage method for recovering readable source from
+MoonSec v1, v2 and v3.
 
----
+## Elsewhere
 
-## 📊 GitHub activity
-
-<div align="center">
-
-![GitHub followers](https://img.shields.io/github/followers/stijnswapped?style=for-the-badge&logo=github)
-![GitHub stars](https://img.shields.io/github/stars/stijnswapped?affiliations=OWNER&style=for-the-badge&logo=github)
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/stijnswapped/stijnswapped/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-
-</div>
-
----
-
-## 📈 Contribution activity
-
-<div align="center">
-
-[![Stijn's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=stijnswapped\&hide_border=true\&area=true\&custom_title=Contribution%20Activity)](https://github.com/stijnswapped)
-
-</div>
-
----
-
-## 🧪 Featured project
-
-<div align="center">
-
-<a href="https://github.com/stijnswapped/seoscraper">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=stijnswapped&repo=seoscraper&hide_border=true&theme=transparent" alt="SEO Scraper repository card" />
-</a>
-
-</div>
-
-### `seoscraper`
-
-A modern SEO scraping / analysis project built around fast data extraction, browser automation, APIs, and a clean web interface.
-
-**Tech:** TypeScript · React · Node.js · Fastify · Vite · Tailwind CSS · Docker · Python
-
----
-
-## 🧭 How I like to build
-
-```text
-01. Understand the actual problem
-02. Remove unnecessary complexity
-03. Build the smallest strong version
-04. Make the UX feel effortless
-05. Measure, break, improve, repeat
-```
-
-I like products that feel simple on the surface while doing serious work underneath.
-
----
-
-## 🔬 Areas I keep coming back to
-
-`AI` · `Cybersecurity` · `Developer Experience` · `Automation` · `Web Performance` · `Design Systems` · `Local-first Software` · `Real-time UX`
-
----
-
-## 🕹️ Tiny developer status
-
-```diff
-+ Building useful things
-+ Breaking things intentionally
-+ Fixing them slightly better
-+ Shipping before "perfect"
-- Writing 47-page architecture docs for a button
-```
-
----
-
-<div align="center">
-
-### Build fast. Make it clean. Keep it useful.
-
-<img src="https://komarev.com/ghpvc/?username=stijnswapped&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
-
-<br/><br/>
-
-<sub>Thanks for stopping by ✌️</sub>
-
-</div>
+- [stijn.tf](https://stijn.tf)
+- [LinkedIn](https://www.linkedin.com/in/stijnvdd)
+- [Instagram](https://www.instagram.com/stijncx)
+- [@zyphcore](https://github.com/zyphcore)
